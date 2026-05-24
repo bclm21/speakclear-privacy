@@ -4,11 +4,11 @@ This folder is a tiny public GitHub Pages site for SpeakClear's privacy policy.
 
 Expected public repo:
 
-- `bclm21/speakclear-privacy`
+- `ezibc/speakclear-privacy`
 
 Expected public URL after GitHub Pages is enabled:
 
-- `https://bclm21.github.io/speakclear-privacy/`
+- `https://ezibc.github.io/speakclear-privacy/`
 
 Main file:
 
